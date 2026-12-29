@@ -5,10 +5,8 @@ on:
   workflow_dispatch:
 jobs:
   site:
-    uses: Scouren/Schemify/.github/workflows/site.yml@interop-site
+    uses: Scouren/Schemify/.github/workflows/site.yml@main
     permissions:
       contents: read
       pages: write
       id-token: write
-    with:
-      schemify: interop-site
