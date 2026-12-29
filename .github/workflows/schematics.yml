@@ -1,0 +1,14 @@
+name: schematics
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  site:
+    uses: Scouren/Schemify/.github/workflows/site.yml@interop-site
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    with:
+      schemify: interop-site
